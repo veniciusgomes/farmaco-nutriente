@@ -5123,5 +5123,31 @@
     "manejo": "atencao",
     "recomendacao": "É recomendável que o medicamento seja administrado junto com algum alimento.",
     "fonte": "Bula profissional — LFM-Mefloquina (Laboratório Farmacêutico da Marinha)"
+  },
+  {
+    "farmaco": "Artemeter + lumefantrina",
+    "comerciais": [
+      "Coartem"
+    ],
+    "nutriente": "Alimentos ou bebidas ricos em gordura (ex.: leite)",
+    "categoria": "alimento",
+    "efeito": "O consumo de alimentos aumenta a absorção do artemeter (biodisponibilidade relativa mais que o dobro) e da lumefantrina (16 vezes após refeição rica em gordura); em jejum a absorção da lumefantrina é muito baixa.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Administrar com alimentos ou bebidas ricos em gordura, como leite; orientar o paciente a voltar à alimentação normal assim que tolerar os alimentos.",
+    "fonte": "Bula profissional — Coartem Dispersível (Novartis)"
+  },
+  {
+    "farmaco": "Artemeter + lumefantrina",
+    "comerciais": [
+      "Coartem"
+    ],
+    "nutriente": "Suco de grapefruit (toranja)",
+    "categoria": "alimento",
+    "efeito": "A administração de artemeter com suco de grapefruit concentrado em adultos saudáveis aumentou em cerca de duas vezes a exposição sistêmica ao fármaco original.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "evitar",
+    "recomendacao": "Evitar suco de grapefruit durante o tratamento com Coartem.",
+    "fonte": "Bula profissional — Coartem Dispersível (Novartis)"
   }
 ]

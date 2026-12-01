@@ -376,7 +376,7 @@
   <div class="search-panel">
     <label for="drugInput">Fármaco(s)</label>
     <textarea id="drugInput" placeholder="ex.: levotiroxina, varfarina, sinvastatina&#10;(separe vários por vírgula ou uma linha por fármaco)"></textarea>
-    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 211 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
+    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 212 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
     <div class="search-row">
       <button class="btn-primary" id="searchBtn">Buscar interações</button>
       <button class="btn-ghost" id="clearBtn">Limpar</button>
@@ -2222,6 +2222,16 @@
      efeito:"A absorção da mefloquina é favorecida pela presença de alimentos.", mecanismo:"Provavelmente, devido à ampla circulação enterogástrica e enteroepática.",
      manejo:"atencao", recomendacao:"É recomendável que o medicamento seja administrado junto com algum alimento.",
      fonte:"Bula profissional — LFM-Mefloquina (Laboratório Farmacêutico da Marinha)"},
+
+    // Artemeter + lumefantrina
+    {farmaco:"Artemeter + lumefantrina", comerciais:["Coartem"], nutriente:"Alimentos ou bebidas ricos em gordura (ex.: leite)", categoria:"alimento",
+     efeito:"O consumo de alimentos aumenta a absorção do artemeter (biodisponibilidade relativa mais que o dobro) e da lumefantrina (16 vezes após refeição rica em gordura); em jejum a absorção da lumefantrina é muito baixa.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Administrar com alimentos ou bebidas ricos em gordura, como leite; orientar o paciente a voltar à alimentação normal assim que tolerar os alimentos.",
+     fonte:"Bula profissional — Coartem Dispersível (Novartis)"},
+    {farmaco:"Artemeter + lumefantrina", comerciais:["Coartem"], nutriente:"Suco de grapefruit (toranja)", categoria:"alimento",
+     efeito:"A administração de artemeter com suco de grapefruit concentrado em adultos saudáveis aumentou em cerca de duas vezes a exposição sistêmica ao fármaco original.", mecanismo:"Não detalhado na bula.",
+     manejo:"evitar", recomendacao:"Evitar suco de grapefruit durante o tratamento com Coartem.",
+     fonte:"Bula profissional — Coartem Dispersível (Novartis)"},
   ];
 
   var MANAGE_META = {
@@ -2250,7 +2260,7 @@
       '<span class="stat"><b>'+drugs+'</b> fármacos mapeados</span>' +
       '<span class="stat"><b>'+DATA.length+'</b> interações registradas</span>' +
       '<span class="stat">fonte: <b>ANVISA</b> (bulas profissionais)</span>' +
-      '<span class="stat">atualizado em <b>24/11/2026</b></span>';
+      '<span class="stat">atualizado em <b>01/12/2026</b></span>';
   }
 
   function renderAboutList(){
@@ -2394,7 +2404,7 @@
   document.getElementById("exportBtn").addEventListener("click", exportCSV);
 
   document.getElementById("pagefoot").innerHTML =
-    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 24/11/2026, sem revisão farmacêutica/nutricional formal." +
+    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 01/12/2026, sem revisão farmacêutica/nutricional formal." +
     '<div class="credit">Feito por Venicius Gomes · ' +
     '<a href="https://www.linkedin.com/in/venicius-gomes-santiago" target="_blank" rel="noopener">LinkedIn</a> · ' +
     '<a href="https://github.com/veniciusgomes" target="_blank" rel="noopener">GitHub</a></div>';
