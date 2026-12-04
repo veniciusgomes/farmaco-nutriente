@@ -5149,5 +5149,31 @@
     "manejo": "evitar",
     "recomendacao": "Evitar suco de grapefruit durante o tratamento com Coartem.",
     "fonte": "Bula profissional — Coartem Dispersível (Novartis)"
+  },
+  {
+    "farmaco": "Clobazam",
+    "comerciais": [
+      "Frisium"
+    ],
+    "nutriente": "Alimentos (administração com a alimentação)",
+    "categoria": "alimento",
+    "efeito": "A administração com a alimentação retarda a absorção do clobazam em aproximadamente 1 hora.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "O clobazam pode ser administrado com ou sem alimentos.",
+    "fonte": "Bula profissional — Frisium (Sanofi Medley)"
+  },
+  {
+    "farmaco": "Clobazam",
+    "comerciais": [
+      "Frisium"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "O consumo concomitante de álcool pode aumentar a biodisponibilidade do clobazam em 50%.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "evitar",
+    "recomendacao": "É recomendado não consumir álcool durante o tratamento com o clobazam.",
+    "fonte": "Bula profissional — Frisium (Sanofi Medley)"
   }
 ]
