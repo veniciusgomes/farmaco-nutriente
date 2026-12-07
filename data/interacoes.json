@@ -5175,5 +5175,124 @@
     "manejo": "evitar",
     "recomendacao": "É recomendado não consumir álcool durante o tratamento com o clobazam.",
     "fonte": "Bula profissional — Frisium (Sanofi Medley)"
+  },
+  {
+    "farmaco": "Fumarato de tenofovir desoproxila",
+    "comerciais": [
+      "Fumarato de tenofovir desoproxila Blanver"
+    ],
+    "nutriente": "Refeição hipercalórica rica em gorduras",
+    "categoria": "alimento",
+    "efeito": "Aumenta a biodisponibilidade oral do tenofovir (AUC0-∞ cerca de 40% e Cmax cerca de 14%) e retarda em cerca de 1 hora o tempo até a Cmax; refeição leve não teve efeito significante.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "A dose é de 300 mg uma vez ao dia, com ou sem alimentos.",
+    "fonte": "Bula profissional — Fumarato de tenofovir desoproxila (Blanver Farmoquímica e Farmacêutica S.A.)"
+  },
+  {
+    "farmaco": "Fumarato de tenofovir desoproxila",
+    "comerciais": [
+      "Fumarato de tenofovir desoproxila Blanver"
+    ],
+    "nutriente": "Alimentação (jejum ou refeição leve) na coadministração com didanosina revestida gastro-resistente",
+    "categoria": "alimento",
+    "efeito": "Na coadministração com didanosina, a bula determina condição alimentar específica: jejum ou refeição leve para a didanosina revestida gastro-resistente; jejum para a didanosina tamponada.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Ao coadministrar com didanosina revestida gastro-resistente, estar em jejum ou ingerir refeição leve (< 400 kcal, 20% de gordura); manter jejum com didanosina tamponada.",
+    "fonte": "Bula profissional — Fumarato de tenofovir desoproxila (Blanver Farmoquímica e Farmacêutica S.A.)"
+  },
+  {
+    "farmaco": "Amoxicilina + clavulanato de potássio",
+    "comerciais": [
+      "Clavulin"
+    ],
+    "nutriente": "Refeição (início da refeição)",
+    "categoria": "alimento",
+    "efeito": "A absorção de amoxicilina-clavulanato é otimizada quando tomado no início de uma refeição.",
+    "mecanismo": "Ambos os sais permanecem estáveis na presença do ácido clorídrico do suco gástrico, podendo ser administrados com as refeições.",
+    "manejo": "atencao",
+    "recomendacao": "Administrar no início da refeição, o que favorece a absorção e minimiza a intolerância gastrintestinal.",
+    "fonte": "Bula profissional — Clavulin comprimidos revestidos (GlaxoSmithKline Brasil)"
+  },
+  {
+    "farmaco": "Cloridrato de metilfenidato",
+    "comerciais": [
+      "Ritalina",
+      "Ritalina LA"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "O álcool pode exacerbar os efeitos adversos de fármacos psicoativos no SNC, inclusive da Ritalina.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "evitar",
+    "recomendacao": "Recomendável que os pacientes se abstenham de álcool durante o tratamento.",
+    "fonte": "Bula profissional — Ritalina / Ritalina LA (Novartis)"
+  },
+  {
+    "farmaco": "Cloridrato de metilfenidato",
+    "comerciais": [
+      "Ritalina",
+      "Ritalina LA"
+    ],
+    "nutriente": "Cafeína e bebidas energéticas (estimulantes não farmacoterapêuticos)",
+    "categoria": "outro",
+    "efeito": "Estimulantes, incluindo bebidas energéticas e cafeína, devem ser usados com cautela durante o tratamento.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Usar estimulantes não farmacoterapêuticos, como bebidas energéticas e cafeína, com cautela durante o tratamento.",
+    "fonte": "Bula profissional — Ritalina / Ritalina LA (Novartis)"
+  },
+  {
+    "farmaco": "Cloridrato de metilfenidato",
+    "comerciais": [
+      "Ritalina"
+    ],
+    "nutriente": "Alimentos (comprimidos)",
+    "categoria": "alimento",
+    "efeito": "A ingestão dos comprimidos com alimentos aumentou a Cmax (23%) e a AUC (15%) do metilfenidato, sem efeito na absorção.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Os comprimidos podem ser tomados com ou sem alimentos.",
+    "fonte": "Bula profissional — Ritalina / Ritalina LA (Novartis)"
+  },
+  {
+    "farmaco": "Cloridrato de metilfenidato",
+    "comerciais": [
+      "Ritalina LA"
+    ],
+    "nutriente": "Refeição rica em gordura (cápsulas de liberação prolongada)",
+    "categoria": "alimento",
+    "efeito": "Sem diferença na biodisponibilidade com café da manhã leve ou rico em gorduras versus jejum, embora refeição rica em gordura tenha reduzido a Cmax em cerca de 25% e atrasado o Tmax em uma hora.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Ritalina LA pode ser administrada com ou sem alimento; não há evidências de flutuação de dose na presença ou ausência de alimento.",
+    "fonte": "Bula profissional — Ritalina / Ritalina LA (Novartis)"
+  },
+  {
+    "farmaco": "Dimesilato de lisdexanfetamina",
+    "comerciais": [
+      "Venvanse"
+    ],
+    "nutriente": "Ácido ascórbico (vitamina C)",
+    "categoria": "vitamina",
+    "efeito": "O ácido ascórbico e outros agentes e condições que acidificam a urina aumentam a excreção urinária e reduzem a meia-vida de anfetaminas.",
+    "mecanismo": "Acidificação da urina, com aumento da excreção urinária das anfetaminas.",
+    "manejo": "atencao",
+    "recomendacao": "Interação listada pela bula como clinicamente importante; a bula não traz conduta específica.",
+    "fonte": "Bula profissional — Venvanse (Takeda Pharma Ltda.)"
+  },
+  {
+    "farmaco": "Dimesilato de lisdexanfetamina",
+    "comerciais": [
+      "Venvanse"
+    ],
+    "nutriente": "Refeição rica em gordura e alimentos pastosos (iogurte)",
+    "categoria": "alimento",
+    "efeito": "Não afetam a ASC e a Cmax da d-anfetamina em adultos sadios, mas prolongam o Tmax em cerca de 1 hora (3,8 h em jejum para 4,7 h após refeição rica em gordura ou 4,2 h após iogurte).",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Pode ser tomado com ou sem alimentos.",
+    "fonte": "Bula profissional — Venvanse (Takeda Pharma Ltda.)"
   }
 ]
