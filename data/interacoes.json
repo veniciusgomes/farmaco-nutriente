@@ -5294,5 +5294,57 @@
     "manejo": "atencao",
     "recomendacao": "Pode ser tomado com ou sem alimentos.",
     "fonte": "Bula profissional — Venvanse (Takeda Pharma Ltda.)"
+  },
+  {
+    "farmaco": "Fluvastatina sódica",
+    "comerciais": [
+      "Lescol"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "Pacientes com história de hepatopatia ou de ingestão de grande quantidade de álcool exigem cuidado ao receber o fármaco.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Ter cuidado ao administrar em pacientes com história de hepatopatia ou de ingestão de grande quantidade de álcool.",
+    "fonte": "Bula profissional — Lescol (Novartis)"
+  },
+  {
+    "farmaco": "Repaglinida",
+    "comerciais": [
+      "Prandin"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "O álcool pode intensificar e prolongar o efeito hipoglicemiante da repaglinida.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Atenção ao risco de hipoglicemia na ingestão de álcool durante o uso.",
+    "fonte": "Bula profissional — Prandin (Novo Nordisk)"
+  },
+  {
+    "farmaco": "Nateglinida",
+    "comerciais": [
+      "Starlix"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "O risco de hipoglicemia em diabéticos tipo 2 pode ser aumentado pela ingestão de álcool.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Atenção ao risco de hipoglicemia com ingestão de álcool.",
+    "fonte": "Bula profissional — Starlix (Novartis)"
+  },
+  {
+    "farmaco": "Bromocriptina",
+    "comerciais": [
+      "Parlodel"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "O álcool pode potencializar os efeitos colaterais da bromocriptina e reduzir a tolerabilidade ao medicamento.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Atenção ao consumo de álcool durante o tratamento, pois pode piorar efeitos colaterais e reduzir a tolerabilidade.",
+    "fonte": "Bula profissional — Parlodel (Novartis)"
   }
 ]

@@ -376,7 +376,7 @@
   <div class="search-panel">
     <label for="drugInput">Fármaco(s)</label>
     <textarea id="drugInput" placeholder="ex.: levotiroxina, varfarina, sinvastatina&#10;(separe vários por vírgula ou uma linha por fármaco)"></textarea>
-    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 217 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
+    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 221 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
     <div class="search-row">
       <button class="btn-primary" id="searchBtn">Buscar interações</button>
       <button class="btn-ghost" id="clearBtn">Limpar</button>
@@ -2283,6 +2283,27 @@
      efeito:"Não afetam a ASC e a Cmax da d-anfetamina em adultos sadios, mas prolongam o Tmax em cerca de 1 hora (3,8 h em jejum para 4,7 h após refeição rica em gordura ou 4,2 h após iogurte).", mecanismo:"Não detalhado na bula.",
      manejo:"atencao", recomendacao:"Pode ser tomado com ou sem alimentos.",
      fonte:"Bula profissional — Venvanse (Takeda Pharma Ltda.)"},
+
+    // Fluvastatina sódica
+    {farmaco:"Fluvastatina sódica", comerciais:["Lescol"], nutriente:"Álcool", categoria:"outro",
+     efeito:"Pacientes com história de hepatopatia ou de ingestão de grande quantidade de álcool exigem cuidado ao receber o fármaco.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Ter cuidado ao administrar em pacientes com história de hepatopatia ou de ingestão de grande quantidade de álcool.",
+     fonte:"Bula profissional — Lescol (Novartis)"},
+    // Repaglinida
+    {farmaco:"Repaglinida", comerciais:["Prandin"], nutriente:"Álcool", categoria:"outro",
+     efeito:"O álcool pode intensificar e prolongar o efeito hipoglicemiante da repaglinida.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Atenção ao risco de hipoglicemia na ingestão de álcool durante o uso.",
+     fonte:"Bula profissional — Prandin (Novo Nordisk)"},
+    // Nateglinida
+    {farmaco:"Nateglinida", comerciais:["Starlix"], nutriente:"Álcool", categoria:"outro",
+     efeito:"O risco de hipoglicemia em diabéticos tipo 2 pode ser aumentado pela ingestão de álcool.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Atenção ao risco de hipoglicemia com ingestão de álcool.",
+     fonte:"Bula profissional — Starlix (Novartis)"},
+    // Bromocriptina
+    {farmaco:"Bromocriptina", comerciais:["Parlodel"], nutriente:"Álcool", categoria:"outro",
+     efeito:"O álcool pode potencializar os efeitos colaterais da bromocriptina e reduzir a tolerabilidade ao medicamento.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Atenção ao consumo de álcool durante o tratamento, pois pode piorar efeitos colaterais e reduzir a tolerabilidade.",
+     fonte:"Bula profissional — Parlodel (Novartis)"},
   ];
 
   var MANAGE_META = {
@@ -2311,7 +2332,7 @@
       '<span class="stat"><b>'+drugs+'</b> fármacos mapeados</span>' +
       '<span class="stat"><b>'+DATA.length+'</b> interações registradas</span>' +
       '<span class="stat">fonte: <b>ANVISA</b> (bulas profissionais)</span>' +
-      '<span class="stat">atualizado em <b>07/12/2026</b></span>';
+      '<span class="stat">atualizado em <b>08/12/2026</b></span>';
   }
 
   function renderAboutList(){
@@ -2455,7 +2476,7 @@
   document.getElementById("exportBtn").addEventListener("click", exportCSV);
 
   document.getElementById("pagefoot").innerHTML =
-    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 07/12/2026, sem revisão farmacêutica/nutricional formal." +
+    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 08/12/2026, sem revisão farmacêutica/nutricional formal." +
     '<div class="credit">Feito por Venicius Gomes · ' +
     '<a href="https://www.linkedin.com/in/venicius-gomes-santiago" target="_blank" rel="noopener">LinkedIn</a> · ' +
     '<a href="https://github.com/veniciusgomes" target="_blank" rel="noopener">GitHub</a></div>';
