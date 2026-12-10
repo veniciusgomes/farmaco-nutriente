@@ -376,7 +376,7 @@
   <div class="search-panel">
     <label for="drugInput">Fármaco(s)</label>
     <textarea id="drugInput" placeholder="ex.: levotiroxina, varfarina, sinvastatina&#10;(separe vários por vírgula ou uma linha por fármaco)"></textarea>
-    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 221 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
+    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 224 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
     <div class="search-row">
       <button class="btn-primary" id="searchBtn">Buscar interações</button>
       <button class="btn-ghost" id="clearBtn">Limpar</button>
@@ -2304,6 +2304,42 @@
      efeito:"O álcool pode potencializar os efeitos colaterais da bromocriptina e reduzir a tolerabilidade ao medicamento.", mecanismo:"Não detalhado na bula.",
      manejo:"atencao", recomendacao:"Atenção ao consumo de álcool durante o tratamento, pois pode piorar efeitos colaterais e reduzir a tolerabilidade.",
      fonte:"Bula profissional — Parlodel (Novartis)"},
+
+    // Rasagilina
+    {farmaco:"Rasagilina", comerciais:["Mesilato de rasagilina Teva"], nutriente:"Alimentos ricos em tiramina", categoria:"amina biogênica",
+     efeito:"Casos pós-comercialização de hipertensão arterial, incluindo raros casos de crise hipertensiva, associados à ingestão de quantidade desconhecida de alimentos ricos em tiramina.", mecanismo:"A rasagilina é inibidor seletivo da MAO-B; não é provável interação com a metabolização da tiramina, que é feita pela MAO-A.",
+     manejo:"monitorar", recomendacao:"Cautela com dietas ricas em tiramina; o médico deve orientar o paciente sobre a ingestão desses alimentos e de medicamentos que contenham amina.",
+     fonte:"Bula profissional — Mesilato de rasagilina Teva (Teva Farmacêutica)"},
+    {farmaco:"Rasagilina", comerciais:["Mesilato de rasagilina Teva"], nutriente:"Refeição gordurosa", categoria:"alimento",
+     efeito:"Com alimentação gordurosa, Cmáx da rasagilina diminui cerca de 60% e a AUC cerca de 20%; o Tmáx não é afetado.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Como a AUC não é significativamente afetada, a rasagilina pode ser administrada com ou sem alimentos.",
+     fonte:"Bula profissional — Mesilato de rasagilina Teva (Teva Farmacêutica)"},
+    {farmaco:"Rasagilina", comerciais:["Mesilato de rasagilina Teva"], nutriente:"Álcool", categoria:"outro",
+     efeito:"Possibilidade de efeitos aditivos com álcool e outros depressores do sistema nervoso central.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Advertir os pacientes sobre a possibilidade de efeitos aditivos de sedativos, álcool e outros depressores do SNC durante o tratamento.",
+     fonte:"Bula profissional — Mesilato de rasagilina Teva (Teva Farmacêutica)"},
+    // Primidona
+    {farmaco:"Primidona", comerciais:["Primid"], nutriente:"Álcool", categoria:"outro",
+     efeito:"Potencializa a depressão central e respiratória causada pelo álcool; pode diminuir a tolerância ao álcool.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Informar os pacientes de que a primidona pode diminuir a tolerância ao álcool e a outros depressores do SNC.",
+     fonte:"Bula profissional — Primid (Apsen Farmacêutica)"},
+    {farmaco:"Primidona", comerciais:["Primid"], nutriente:"Ácido fólico", categoria:"vitamina",
+     efeito:"Pacientes em terapia anticonvulsiva prolongada podem necessitar de suplementação de ácido fólico (e vitamina D) para evitar osteomalácia.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Considerar suplementação de ácido fólico e vitamina D em terapia anticonvulsiva prolongada.",
+     fonte:"Bula profissional — Primid (Apsen Farmacêutica)"},
+    {farmaco:"Primidona", comerciais:["Primid"], nutriente:"Vitamina D", categoria:"vitamina",
+     efeito:"Pacientes em terapia anticonvulsiva prolongada podem necessitar de suplementação de vitamina D (e ácido fólico) para evitar osteomalácia.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Considerar suplementação de ácido fólico e vitamina D em terapia anticonvulsiva prolongada.",
+     fonte:"Bula profissional — Primid (Apsen Farmacêutica)"},
+    // Pramipexol
+    {farmaco:"Pramipexol", comerciais:["Dicloridrato de pramipexol Farmanguinhos"], nutriente:"Alimentos", categoria:"alimento",
+     efeito:"A ingestão de alimentos reduz a taxa de absorção do pramipexol, mas não a extensão da absorção.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Os comprimidos podem ser ingeridos com água, com ou sem alimentos.",
+     fonte:"Bula profissional — Dicloridrato de pramipexol (Fiocruz/Farmanguinhos)"},
+    {farmaco:"Pramipexol", comerciais:["Dicloridrato de pramipexol Farmanguinhos"], nutriente:"Álcool", categoria:"outro",
+     efeito:"Possíveis efeitos aditivos (sedação) com álcool e outros medicamentos sedativos.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Recomenda-se cautela em pacientes que tomem pramipexol junto com álcool ou outros sedativos.",
+     fonte:"Bula profissional — Dicloridrato de pramipexol (Fiocruz/Farmanguinhos)"},
   ];
 
   var MANAGE_META = {
@@ -2332,7 +2368,7 @@
       '<span class="stat"><b>'+drugs+'</b> fármacos mapeados</span>' +
       '<span class="stat"><b>'+DATA.length+'</b> interações registradas</span>' +
       '<span class="stat">fonte: <b>ANVISA</b> (bulas profissionais)</span>' +
-      '<span class="stat">atualizado em <b>08/12/2026</b></span>';
+      '<span class="stat">atualizado em <b>10/12/2026</b></span>';
   }
 
   function renderAboutList(){
@@ -2476,7 +2512,7 @@
   document.getElementById("exportBtn").addEventListener("click", exportCSV);
 
   document.getElementById("pagefoot").innerHTML =
-    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 08/12/2026, sem revisão farmacêutica/nutricional formal." +
+    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 10/12/2026, sem revisão farmacêutica/nutricional formal." +
     '<div class="credit">Feito por Venicius Gomes · ' +
     '<a href="https://www.linkedin.com/in/venicius-gomes-santiago" target="_blank" rel="noopener">LinkedIn</a> · ' +
     '<a href="https://github.com/veniciusgomes" target="_blank" rel="noopener">GitHub</a></div>';
