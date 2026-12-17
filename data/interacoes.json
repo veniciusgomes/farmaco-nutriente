@@ -5450,5 +5450,83 @@
     "manejo": "atencao",
     "recomendacao": "Recomenda-se cautela em pacientes que tomem pramipexol junto com álcool ou outros sedativos.",
     "fonte": "Bula profissional — Dicloridrato de pramipexol (Fiocruz/Farmanguinhos)"
+  },
+  {
+    "farmaco": "Eltrombopague olamina",
+    "comerciais": [
+      "Revolade"
+    ],
+    "nutriente": "Cátions polivalentes (cálcio, ferro, magnésio, alumínio, selênio, zinco) — suplementos minerais e laticínios",
+    "categoria": "mineral",
+    "efeito": "O eltrombopague sofre quelação com cátions polivalentes; um antiácido com cátions polivalentes reduziu a AUC plasmática em 70% e a Cmáx em 70%, com redução significativa da absorção.",
+    "mecanismo": "Quelação do eltrombopague por cátions polivalentes (alumínio, cálcio, ferro, magnésio, selênio e zinco).",
+    "manejo": "separar",
+    "recomendacao": "Ingerir Revolade pelo menos 2 horas antes ou 4 horas depois de antiácidos, laticínios e outros produtos contendo cátions polivalentes, como suplementos minerais.",
+    "fonte": "Bula profissional — Revolade (Novartis)"
+  },
+  {
+    "farmaco": "Eltrombopague olamina",
+    "comerciais": [
+      "Revolade"
+    ],
+    "nutriente": "Refeição rica em calorias, gordura e laticínios (cálcio)",
+    "categoria": "alimento",
+    "efeito": "Dose única de 50 mg com desjejum padrão de alto teor calórico e de gordura, incluindo laticínios, reduziu a AUC0-∞ em 59% e a Cmáx em 65%. Alimentos com baixo teor de cálcio (<50 mg), como frutas, presunto magro, carne, suco de frutas não enriquecido, leite de soja e grãos não enriquecidos, não afetaram significativamente a exposição.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "separar",
+    "recomendacao": "Pode ser ingerido com alimentos que contêm pouco (<50 mg) ou, de preferência, nenhum cálcio; evitar tomar com refeições com laticínios/cálcio (respeitar 2 h antes ou 4 h depois de laticínios).",
+    "fonte": "Bula profissional — Revolade (Novartis)"
+  },
+  {
+    "farmaco": "Lisinopril",
+    "comerciais": [
+      "Lisinopril BioChimico"
+    ],
+    "nutriente": "Suplementos de potássio e substitutos do sal de cozinha contendo potássio",
+    "categoria": "mineral",
+    "efeito": "Hipercalemia ocorreu em alguns pacientes; o uso concomitante, especialmente com comprometimento da função renal, pode levar a aumento significativo do potássio sérico.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "monitorar",
+    "recomendacao": "Se o uso concomitante for julgado apropriado, fazê-lo com cautela e com monitoração frequente do potássio sérico. Fatores de risco: insuficiência renal, diabetes mellitus.",
+    "fonte": "Bula profissional — Lisinopril (Instituto BioChimico)"
+  },
+  {
+    "farmaco": "Ramipril",
+    "comerciais": [
+      "Triatec"
+    ],
+    "nutriente": "Sais de potássio",
+    "categoria": "mineral",
+    "efeito": "O aumento da concentração de potássio sérico pode ser precipitado (associação não recomendada).",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "monitorar",
+    "recomendacao": "O tratamento concomitante com sais de potássio requer monitorização rigorosa do potássio sérico.",
+    "fonte": "Bula profissional — Triatec (Sanofi-Aventis)"
+  },
+  {
+    "farmaco": "Ramipril",
+    "comerciais": [
+      "Triatec"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "Aumento da vasodilatação; o ramipril pode potencializar o efeito do álcool.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Atenção ao consumo de álcool durante o tratamento, pois seu efeito pode ser potencializado.",
+    "fonte": "Bula profissional — Triatec (Sanofi-Aventis)"
+  },
+  {
+    "farmaco": "Ramipril",
+    "comerciais": [
+      "Triatec"
+    ],
+    "nutriente": "Sal (ingestão de sal/sódio)",
+    "categoria": "mineral",
+    "efeito": "A ingestão aumentada de sal pode atenuar o efeito anti-hipertensivo do ramipril.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Considerar a ingestão de sal como fator que pode reduzir o efeito anti-hipertensivo.",
+    "fonte": "Bula profissional — Triatec (Sanofi-Aventis)"
   }
 ]
