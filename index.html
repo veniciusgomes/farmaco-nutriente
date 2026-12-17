@@ -376,7 +376,7 @@
   <div class="search-panel">
     <label for="drugInput">Fármaco(s)</label>
     <textarea id="drugInput" placeholder="ex.: levotiroxina, varfarina, sinvastatina&#10;(separe vários por vírgula ou uma linha por fármaco)"></textarea>
-    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 227 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
+    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 229 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
     <div class="search-row">
       <button class="btn-primary" id="searchBtn">Buscar interações</button>
       <button class="btn-ghost" id="clearBtn">Limpar</button>
@@ -2368,6 +2368,21 @@
      efeito:"A ingestão aumentada de sal pode atenuar o efeito anti-hipertensivo do ramipril.", mecanismo:"Não detalhado na bula.",
      manejo:"atencao", recomendacao:"Considerar a ingestão de sal como fator que pode reduzir o efeito anti-hipertensivo.",
      fonte:"Bula profissional — Triatec (Sanofi-Aventis)"},
+
+    // Cloridrato de propafenona
+    {farmaco:"Cloridrato de propafenona", comerciais:["Cloridrato de propafenona Abbott"], nutriente:"Suco de grapefruit (toranja ou pomelo)", categoria:"alimento",
+     efeito:"Pode aumentar os níveis de cloridrato de propafenona.", mecanismo:"Listado entre os inibidores das enzimas CYP2D6, CYP1A2 e CYP3A4.",
+     manejo:"monitorar", recomendacao:"Quando administrado com inibidores destas enzimas, monitorar cuidadosamente os pacientes e ajustar a dose de acordo.",
+     fonte:"Bula profissional — Cloridrato de propafenona (Abbott Laboratórios do Brasil)"},
+    // Bosutinibe
+    {farmaco:"Bosutinibe", comerciais:["Bosulif"], nutriente:"Produtos de toranja", categoria:"alimento",
+     efeito:"Pode ocorrer aumento da concentração plasmática do bosutinibe.", mecanismo:"Produtos de toranja são citados entre os inibidores moderados de CYP3A.",
+     manejo:"evitar", recomendacao:"Evitar o uso concomitante com inibidores moderados de CYP3A (incluindo produtos de toranja); se necessário, considerar redução da dose de bosutinibe.",
+     fonte:"Bula profissional — Bosulif (Pfizer)"},
+    {farmaco:"Bosutinibe", comerciais:["Bosulif"], nutriente:"Alimentos (refeição)", categoria:"alimento",
+     efeito:"Os alimentos aumentaram a Cmáx do bosutinibe em 1,8 vez e a ASC em 1,7 vez em comparação ao estado em jejum.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Administrar oralmente uma vez ao dia com alimentos, aproximadamente na mesma hora todos os dias.",
+     fonte:"Bula profissional — Bosulif (Pfizer)"},
   ];
 
   var MANAGE_META = {
