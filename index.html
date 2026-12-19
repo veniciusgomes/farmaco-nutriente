@@ -376,7 +376,7 @@
   <div class="search-panel">
     <label for="drugInput">Fármaco(s)</label>
     <textarea id="drugInput" placeholder="ex.: levotiroxina, varfarina, sinvastatina&#10;(separe vários por vírgula ou uma linha por fármaco)"></textarea>
-    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 229 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
+    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 233 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
     <div class="search-row">
       <button class="btn-primary" id="searchBtn">Buscar interações</button>
       <button class="btn-ghost" id="clearBtn">Limpar</button>
@@ -2383,6 +2383,35 @@
      efeito:"Os alimentos aumentaram a Cmáx do bosutinibe em 1,8 vez e a ASC em 1,7 vez em comparação ao estado em jejum.", mecanismo:"Não detalhado na bula.",
      manejo:"atencao", recomendacao:"Administrar oralmente uma vez ao dia com alimentos, aproximadamente na mesma hora todos os dias.",
      fonte:"Bula profissional — Bosulif (Pfizer)"},
+
+    // Tinidazol
+    {farmaco:"Tinidazol", comerciais:["Tinidazol EMS"], nutriente:"Álcool", categoria:"outro",
+     efeito:"Uso concomitante pode produzir reações do tipo dissulfiram (rubor, cãibras abdominais, vômito e taquicardia).", mecanismo:"Não detalhado na bula.",
+     manejo:"evitar", recomendacao:"Evitar bebidas alcoólicas durante o tratamento e por no mínimo 72 horas após o término do tratamento.",
+     fonte:"Bula profissional — Tinidazol EMS (EMS S/A)"},
+    // Secnidazol
+    {farmaco:"Secnidazol", comerciais:["Secnimax"], nutriente:"Álcool", categoria:"outro",
+     efeito:"Ingestão de álcool durante o tratamento causa calor, vermelhidão, vômito e taquicardia (associação desaconselhável).", mecanismo:"Não detalhado na bula.",
+     manejo:"evitar", recomendacao:"Evitar bebidas alcoólicas durante o tratamento e por até 4 dias após o seu término; evitar também medicamentos contendo álcool durante o tratamento.",
+     fonte:"Bula profissional — Secnimax (Laboratório Globo)"},
+    // Acitretina
+    {farmaco:"Acitretina", comerciais:["Neotigason"], nutriente:"Álcool", categoria:"outro",
+     efeito:"O uso concomitante de álcool durante o tratamento potencializa a formação de etretinato, agente altamente teratogênico.", mecanismo:"Formação de etretinato, que tem meia-vida mais longa (aproximadamente 120 dias) que a acitretina.",
+     manejo:"evitar", recomendacao:"Proibida a ingestão de álcool (em bebidas, alimentação ou medicamentos) durante o tratamento e até dois meses após o término da terapia.",
+     fonte:"Bula (paciente) — Neotigason (Teva Farmacêutica)"},
+    {farmaco:"Acitretina", comerciais:["Neotigason"], nutriente:"Alimentos", categoria:"alimento",
+     efeito:"A biodisponibilidade da acitretina por via oral é melhor quando administrada junto com alimentos.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Tomar as cápsulas de preferência uma vez ao dia, com alimentos ou com um pouco de leite.",
+     fonte:"Bula (paciente) — Neotigason (Teva Farmacêutica)"},
+    // Pitavastatina cálcica
+    {farmaco:"Pitavastatina cálcica", comerciais:["Pivast"], nutriente:"Álcool", categoria:"outro",
+     efeito:"Deve ser usada com cautela em pacientes que consomem quantidades substanciais de álcool.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Usar com cautela em pacientes que consomem quantidades substanciais de álcool, como com outros inibidores da HMG-CoA redutase.",
+     fonte:"Bula profissional — Pivast (Eurofarma)"},
+    {farmaco:"Pitavastatina cálcica", comerciais:["Pivast"], nutriente:"Refeição rica em gordura", categoria:"alimento",
+     efeito:"A administração com refeição rica em gordura (50% de gordura) reduz a Cmáx da pitavastatina em 43%, sem reduzir significativamente a AUC.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"A bula orienta administrar a dose de 2 a 4 mg uma vez ao dia, a qualquer hora, com ou sem alimento.",
+     fonte:"Bula profissional — Pivast (Eurofarma)"},
   ];
 
   var MANAGE_META = {
@@ -2411,7 +2440,7 @@
       '<span class="stat"><b>'+drugs+'</b> fármacos mapeados</span>' +
       '<span class="stat"><b>'+DATA.length+'</b> interações registradas</span>' +
       '<span class="stat">fonte: <b>ANVISA</b> (bulas profissionais)</span>' +
-      '<span class="stat">atualizado em <b>17/12/2026</b></span>';
+      '<span class="stat">atualizado em <b>19/12/2026</b></span>';
   }
 
   function renderAboutList(){
@@ -2555,7 +2584,7 @@
   document.getElementById("exportBtn").addEventListener("click", exportCSV);
 
   document.getElementById("pagefoot").innerHTML =
-    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 17/12/2026, sem revisão farmacêutica/nutricional formal." +
+    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 19/12/2026, sem revisão farmacêutica/nutricional formal." +
     '<div class="credit">Feito por Venicius Gomes · ' +
     '<a href="https://www.linkedin.com/in/venicius-gomes-santiago" target="_blank" rel="noopener">LinkedIn</a> · ' +
     '<a href="https://github.com/veniciusgomes" target="_blank" rel="noopener">GitHub</a></div>';

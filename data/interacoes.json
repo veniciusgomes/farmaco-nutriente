@@ -5567,5 +5567,83 @@
     "manejo": "atencao",
     "recomendacao": "Administrar oralmente uma vez ao dia com alimentos, aproximadamente na mesma hora todos os dias.",
     "fonte": "Bula profissional — Bosulif (Pfizer)"
+  },
+  {
+    "farmaco": "Tinidazol",
+    "comerciais": [
+      "Tinidazol EMS"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "Uso concomitante pode produzir reações do tipo dissulfiram (rubor, cãibras abdominais, vômito e taquicardia).",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "evitar",
+    "recomendacao": "Evitar bebidas alcoólicas durante o tratamento e por no mínimo 72 horas após o término do tratamento.",
+    "fonte": "Bula profissional — Tinidazol EMS (EMS S/A)"
+  },
+  {
+    "farmaco": "Secnidazol",
+    "comerciais": [
+      "Secnimax"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "Ingestão de álcool durante o tratamento causa calor, vermelhidão, vômito e taquicardia (associação desaconselhável).",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "evitar",
+    "recomendacao": "Evitar bebidas alcoólicas durante o tratamento e por até 4 dias após o seu término; evitar também medicamentos contendo álcool durante o tratamento.",
+    "fonte": "Bula profissional — Secnimax (Laboratório Globo)"
+  },
+  {
+    "farmaco": "Acitretina",
+    "comerciais": [
+      "Neotigason"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "O uso concomitante de álcool durante o tratamento potencializa a formação de etretinato, agente altamente teratogênico.",
+    "mecanismo": "Formação de etretinato, que tem meia-vida mais longa (aproximadamente 120 dias) que a acitretina.",
+    "manejo": "evitar",
+    "recomendacao": "Proibida a ingestão de álcool (em bebidas, alimentação ou medicamentos) durante o tratamento e até dois meses após o término da terapia.",
+    "fonte": "Bula (paciente) — Neotigason (Teva Farmacêutica)"
+  },
+  {
+    "farmaco": "Acitretina",
+    "comerciais": [
+      "Neotigason"
+    ],
+    "nutriente": "Alimentos",
+    "categoria": "alimento",
+    "efeito": "A biodisponibilidade da acitretina por via oral é melhor quando administrada junto com alimentos.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Tomar as cápsulas de preferência uma vez ao dia, com alimentos ou com um pouco de leite.",
+    "fonte": "Bula (paciente) — Neotigason (Teva Farmacêutica)"
+  },
+  {
+    "farmaco": "Pitavastatina cálcica",
+    "comerciais": [
+      "Pivast"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "Deve ser usada com cautela em pacientes que consomem quantidades substanciais de álcool.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Usar com cautela em pacientes que consomem quantidades substanciais de álcool, como com outros inibidores da HMG-CoA redutase.",
+    "fonte": "Bula profissional — Pivast (Eurofarma)"
+  },
+  {
+    "farmaco": "Pitavastatina cálcica",
+    "comerciais": [
+      "Pivast"
+    ],
+    "nutriente": "Refeição rica em gordura",
+    "categoria": "alimento",
+    "efeito": "A administração com refeição rica em gordura (50% de gordura) reduz a Cmáx da pitavastatina em 43%, sem reduzir significativamente a AUC.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "A bula orienta administrar a dose de 2 a 4 mg uma vez ao dia, a qualquer hora, com ou sem alimento.",
+    "fonte": "Bula profissional — Pivast (Eurofarma)"
   }
 ]
