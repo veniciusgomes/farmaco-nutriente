@@ -5645,5 +5645,31 @@
     "manejo": "atencao",
     "recomendacao": "A bula orienta administrar a dose de 2 a 4 mg uma vez ao dia, a qualquer hora, com ou sem alimento.",
     "fonte": "Bula profissional — Pivast (Eurofarma)"
+  },
+  {
+    "farmaco": "Fosfomicina trometamol",
+    "comerciais": [
+      "Monuril"
+    ],
+    "nutriente": "Alimentos (refeições)",
+    "categoria": "alimento",
+    "efeito": "Alimentos podem adiar a absorção da fosfomicina, com leve diminuição dos picos plasmáticos e das concentrações urinárias.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "separar",
+    "recomendacao": "É preferível tomar o medicamento de estômago vazio ou em torno de duas a três horas após as refeições.",
+    "fonte": "Bula profissional — Monuril (Zambon)"
+  },
+  {
+    "farmaco": "Cetoprofeno",
+    "comerciais": [
+      "Cetoprofeno Eurofarma (comprimidos de liberação prolongada 150 mg)"
+    ],
+    "nutriente": "Alimentos",
+    "categoria": "alimento",
+    "efeito": "O uso concomitante com alimentos pode retardar a absorção do cetoprofeno e reduzir o pico plasmático (Cmáx), sem modificar a biodisponibilidade total; não foram observadas interações clinicamente significativas.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Os comprimidos devem ser ingeridos por via oral com 1 copo de água durante as refeições.",
+    "fonte": "Bula profissional — Cetoprofeno comprimidos de liberação prolongada 150 mg (Eurofarma)"
   }
 ]
