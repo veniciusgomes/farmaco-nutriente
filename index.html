@@ -376,7 +376,7 @@
   <div class="search-panel">
     <label for="drugInput">Fármaco(s)</label>
     <textarea id="drugInput" placeholder="ex.: levotiroxina, varfarina, sinvastatina&#10;(separe vários por vírgula ou uma linha por fármaco)"></textarea>
-    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 235 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
+    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 238 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
     <div class="search-row">
       <button class="btn-primary" id="searchBtn">Buscar interações</button>
       <button class="btn-ghost" id="clearBtn">Limpar</button>
@@ -2423,6 +2423,30 @@
      efeito:"O uso concomitante com alimentos pode retardar a absorção do cetoprofeno e reduzir o pico plasmático (Cmáx), sem modificar a biodisponibilidade total; não foram observadas interações clinicamente significativas.", mecanismo:"Não detalhado na bula.",
      manejo:"atencao", recomendacao:"Os comprimidos devem ser ingeridos por via oral com 1 copo de água durante as refeições.",
      fonte:"Bula profissional — Cetoprofeno comprimidos de liberação prolongada 150 mg (Eurofarma)"},
+
+    // Domperidona
+    {farmaco:"Domperidona", comerciais:["Domperidona Eurofarma"], nutriente:"Alimentos (refeições)", categoria:"alimento",
+     efeito:"Quando tomada após as refeições, a absorção é retardada; a biodisponibilidade aumenta em indivíduos normais e a AUC aumenta levemente.", mecanismo:"Não detalhado na bula.",
+     manejo:"separar", recomendacao:"Tomar antes das refeições; pacientes com queixas gastrintestinais devem tomar 15 a 30 minutos antes.",
+     fonte:"Bula profissional — Domperidona Eurofarma (Eurofarma)"},
+    {farmaco:"Domperidona", comerciais:["Domperidona Eurofarma"], nutriente:"Potássio e magnésio (distúrbios eletrolíticos)", categoria:"mineral",
+     efeito:"Hipocalemia, hipercalemia e hipomagnesemia aumentam o risco pró-arrítmico.", mecanismo:"Não detalhado na bula.",
+     manejo:"evitar", recomendacao:"O uso não é recomendado em pacientes com distúrbios eletrolíticos significativos (hipocalemia, hipercalemia, hipomagnesemia).",
+     fonte:"Bula profissional — Domperidona Eurofarma (Eurofarma)"},
+    // Fumarato de rupatadina
+    {farmaco:"Fumarato de rupatadina", comerciais:["Rupafin"], nutriente:"Suco de toranja (grapefruit)", categoria:"alimento",
+     efeito:"Aumenta em 3,5 vezes a exposição sistêmica da rupatadina.", mecanismo:"Não detalhado na bula.",
+     manejo:"evitar", recomendacao:"Não ingerir a rupatadina com toranja ou suco de toranja (grapefruit).",
+     fonte:"Bula profissional — Rupafin (Aché)"},
+    {farmaco:"Fumarato de rupatadina", comerciais:["Rupafin"], nutriente:"Potássio (hipocalemia)", categoria:"mineral",
+     efeito:"A bula pede cautela em portadores de hipocalemia.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Usar com cautela em pacientes com hipocalemia.",
+     fonte:"Bula profissional — Rupafin (Aché)"},
+    // Cloridrato de dapoxetina
+    {farmaco:"Cloridrato de dapoxetina", comerciais:["Prosoy"], nutriente:"Álcool", categoria:"outro",
+     efeito:"Pode aumentar sonolência, tontura, reflexos lentos, julgamento alterado e eventos neurocardiogênicos como síncope, com risco de lesões acidentais.", mecanismo:"Não detalhado na bula.",
+     manejo:"evitar", recomendacao:"Evitar o consumo de álcool durante o tratamento.",
+     fonte:"Bula profissional — Prosoy (Farmoquímica)"},
   ];
 
   var MANAGE_META = {
@@ -2451,7 +2475,7 @@
       '<span class="stat"><b>'+drugs+'</b> fármacos mapeados</span>' +
       '<span class="stat"><b>'+DATA.length+'</b> interações registradas</span>' +
       '<span class="stat">fonte: <b>ANVISA</b> (bulas profissionais)</span>' +
-      '<span class="stat">atualizado em <b>21/12/2026</b></span>';
+      '<span class="stat">atualizado em <b>22/12/2026</b></span>';
   }
 
   function renderAboutList(){
@@ -2595,7 +2619,7 @@
   document.getElementById("exportBtn").addEventListener("click", exportCSV);
 
   document.getElementById("pagefoot").innerHTML =
-    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 21/12/2026, sem revisão farmacêutica/nutricional formal." +
+    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 22/12/2026, sem revisão farmacêutica/nutricional formal." +
     '<div class="credit">Feito por Venicius Gomes · ' +
     '<a href="https://www.linkedin.com/in/venicius-gomes-santiago" target="_blank" rel="noopener">LinkedIn</a> · ' +
     '<a href="https://github.com/veniciusgomes" target="_blank" rel="noopener">GitHub</a></div>';

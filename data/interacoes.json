@@ -5671,5 +5671,70 @@
     "manejo": "atencao",
     "recomendacao": "Os comprimidos devem ser ingeridos por via oral com 1 copo de água durante as refeições.",
     "fonte": "Bula profissional — Cetoprofeno comprimidos de liberação prolongada 150 mg (Eurofarma)"
+  },
+  {
+    "farmaco": "Domperidona",
+    "comerciais": [
+      "Domperidona Eurofarma"
+    ],
+    "nutriente": "Alimentos (refeições)",
+    "categoria": "alimento",
+    "efeito": "Quando tomada após as refeições, a absorção é retardada; a biodisponibilidade aumenta em indivíduos normais e a AUC aumenta levemente.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "separar",
+    "recomendacao": "Tomar antes das refeições; pacientes com queixas gastrintestinais devem tomar 15 a 30 minutos antes.",
+    "fonte": "Bula profissional — Domperidona Eurofarma (Eurofarma)"
+  },
+  {
+    "farmaco": "Domperidona",
+    "comerciais": [
+      "Domperidona Eurofarma"
+    ],
+    "nutriente": "Potássio e magnésio (distúrbios eletrolíticos)",
+    "categoria": "mineral",
+    "efeito": "Hipocalemia, hipercalemia e hipomagnesemia aumentam o risco pró-arrítmico.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "evitar",
+    "recomendacao": "O uso não é recomendado em pacientes com distúrbios eletrolíticos significativos (hipocalemia, hipercalemia, hipomagnesemia).",
+    "fonte": "Bula profissional — Domperidona Eurofarma (Eurofarma)"
+  },
+  {
+    "farmaco": "Fumarato de rupatadina",
+    "comerciais": [
+      "Rupafin"
+    ],
+    "nutriente": "Suco de toranja (grapefruit)",
+    "categoria": "alimento",
+    "efeito": "Aumenta em 3,5 vezes a exposição sistêmica da rupatadina.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "evitar",
+    "recomendacao": "Não ingerir a rupatadina com toranja ou suco de toranja (grapefruit).",
+    "fonte": "Bula profissional — Rupafin (Aché)"
+  },
+  {
+    "farmaco": "Fumarato de rupatadina",
+    "comerciais": [
+      "Rupafin"
+    ],
+    "nutriente": "Potássio (hipocalemia)",
+    "categoria": "mineral",
+    "efeito": "A bula pede cautela em portadores de hipocalemia.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Usar com cautela em pacientes com hipocalemia.",
+    "fonte": "Bula profissional — Rupafin (Aché)"
+  },
+  {
+    "farmaco": "Cloridrato de dapoxetina",
+    "comerciais": [
+      "Prosoy"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "Pode aumentar sonolência, tontura, reflexos lentos, julgamento alterado e eventos neurocardiogênicos como síncope, com risco de lesões acidentais.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "evitar",
+    "recomendacao": "Evitar o consumo de álcool durante o tratamento.",
+    "fonte": "Bula profissional — Prosoy (Farmoquímica)"
   }
 ]
