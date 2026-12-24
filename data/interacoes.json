@@ -5736,5 +5736,109 @@
     "manejo": "evitar",
     "recomendacao": "Evitar o consumo de álcool durante o tratamento.",
     "fonte": "Bula profissional — Prosoy (Farmoquímica)"
+  },
+  {
+    "farmaco": "Paracetamol",
+    "comerciais": [
+      "Tylenol"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "Usuários crônicos de bebidas alcoólicas podem apresentar risco aumentado de doenças hepáticas se ingerirem dose maior que a recomendada (superdose), embora relatos sejam raros.",
+    "mecanismo": "O etanol induz e inibe competitivamente a CYP2E1; a ativação do paracetamol em seu intermediário tóxico geralmente é limitada pelo álcool.",
+    "manejo": "atencao",
+    "recomendacao": "Não exceder as doses recomendadas de paracetamol, inclusive em quem consome regularmente grandes quantidades de álcool.",
+    "fonte": "Bula profissional — Tylenol (Johnson & Johnson)"
+  },
+  {
+    "farmaco": "Paracetamol",
+    "comerciais": [
+      "Tylenol"
+    ],
+    "nutriente": "Alimentos (refeições)",
+    "categoria": "alimento",
+    "efeito": "Alimentos atrasam as concentrações máximas do paracetamol, sem afetar a extensão da absorção.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Pode ser administrado independentemente das refeições; a absorção é mais rápida em jejum.",
+    "fonte": "Bula profissional — Tylenol (Johnson & Johnson)"
+  },
+  {
+    "farmaco": "Cabozantinibe",
+    "comerciais": [
+      "Cabometyx"
+    ],
+    "nutriente": "Alimentos (refeições)",
+    "categoria": "alimento",
+    "efeito": "Refeição rica em gorduras aumentou moderadamente a Cmáx (41%) e a ASC (57%) em relação ao jejum (estudo com dose única de 140 mg em cápsulas).",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "separar",
+    "recomendacao": "Não comer nada durante pelo menos 2 horas antes e 1 hora após a administração.",
+    "fonte": "Bula profissional — Cabometyx (Ipsen)"
+  },
+  {
+    "farmaco": "Cabozantinibe",
+    "comerciais": [
+      "Cabometyx"
+    ],
+    "nutriente": "Toranja (grapefruit) e suco de toranja",
+    "categoria": "alimento",
+    "efeito": "Aumento da exposição ao cabozantinibe, com consequente aumento da toxicidade.",
+    "mecanismo": "A bula lista toranja e suco de toranja entre os inibidores fortes do CYP3A4.",
+    "manejo": "atencao",
+    "recomendacao": "Na administração concomitante com inibidor forte do CYP3A4, a bula recomenda reduzir a dose de Cabometyx.",
+    "fonte": "Bula profissional — Cabometyx (Ipsen)"
+  },
+  {
+    "farmaco": "Cabozantinibe",
+    "comerciais": [
+      "Cabometyx"
+    ],
+    "nutriente": "Cálcio, potássio, magnésio, sódio (eletrólitos)",
+    "categoria": "mineral",
+    "efeito": "Associado a aumento da incidência de anomalias eletrolíticas (hipo e hipercalemia, hipomagnesemia, hipocalcemia, hiponatremia).",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "monitorar",
+    "recomendacao": "Monitorar os parâmetros bioquímicos durante o tratamento e instituir reposição adequada, se necessário.",
+    "fonte": "Bula profissional — Cabometyx (Ipsen)"
+  },
+  {
+    "farmaco": "Olaparibe",
+    "comerciais": [
+      "Lynparza"
+    ],
+    "nutriente": "Suco de toranja (grapefruit)",
+    "categoria": "alimento",
+    "efeito": "Consumo não recomendado durante o tratamento porque o suco é um inibidor da CYP3A.",
+    "mecanismo": "Inibição da CYP3A pelo suco de toranja.",
+    "manejo": "evitar",
+    "recomendacao": "Não consumir suco de toranja (grapefruit) durante o tratamento com Lynparza.",
+    "fonte": "Bula profissional — Lynparza Comprimidos (AstraZeneca)"
+  },
+  {
+    "farmaco": "Olaparibe",
+    "comerciais": [
+      "Lynparza"
+    ],
+    "nutriente": "Alimentos (refeições)",
+    "categoria": "alimento",
+    "efeito": "Alimento diminui a velocidade de absorção (Tmáx atrasado em 2,5 horas e Cmáx reduzida em cerca de 21%), sem afetar significativamente a extensão da absorção.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "atencao",
+    "recomendacao": "Os comprimidos podem ser tomados com ou sem alimentos.",
+    "fonte": "Bula profissional — Lynparza Comprimidos (AstraZeneca)"
+  },
+  {
+    "farmaco": "Baclofeno",
+    "comerciais": [
+      "Lioresal"
+    ],
+    "nutriente": "Álcool",
+    "categoria": "outro",
+    "efeito": "Pode ocorrer aumento da sedação; o risco de depressão respiratória também fica aumentado.",
+    "mecanismo": "Não detalhado na bula.",
+    "manejo": "monitorar",
+    "recomendacao": "No uso concomitante, a bula indica monitoração cuidadosa da função respiratória e cardiovascular, especialmente em pacientes com doença cardiopulmonar e fraqueza dos músculos respiratórios.",
+    "fonte": "Bula profissional — Lioresal (Novartis)"
   }
 ]
