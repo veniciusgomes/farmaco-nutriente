@@ -376,7 +376,7 @@
   <div class="search-panel">
     <label for="drugInput">Fármaco(s)</label>
     <textarea id="drugInput" placeholder="ex.: levotiroxina, varfarina, sinvastatina&#10;(separe vários por vírgula ou uma linha por fármaco)"></textarea>
-    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 242 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
+    <p class="hint">Aceita nome do princípio ativo ou nome comercial. Base atual cobre 245 fármacos — veja "Sobre esta base" abaixo para o escopo completo.</p>
     <div class="search-row">
       <button class="btn-primary" id="searchBtn">Buscar interações</button>
       <button class="btn-ghost" id="clearBtn">Limpar</button>
@@ -2484,6 +2484,42 @@
      efeito:"Pode ocorrer aumento da sedação; o risco de depressão respiratória também fica aumentado.", mecanismo:"Não detalhado na bula.",
      manejo:"monitorar", recomendacao:"No uso concomitante, a bula indica monitoração cuidadosa da função respiratória e cardiovascular, especialmente em pacientes com doença cardiopulmonar e fraqueza dos músculos respiratórios.",
      fonte:"Bula profissional — Lioresal (Novartis)"},
+
+    // Midostaurina
+    {farmaco:"Midostaurina", comerciais:["Rydapt"], nutriente:"Alimentos (refeições; refeição com alto teor de gordura)", categoria:"alimento",
+     efeito:"A AUC aumentou em média 22% com refeição-padrão e 59% com refeição rica em gordura; a Cmáx foi reduzida em 20% e 27%, respectivamente, em comparação com o estômago vazio.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Administrar com alimentos, com uma alimentação com baixo teor de gorduras (alimentação leve).",
+     fonte:"Bula profissional — Rydapt (Novartis)"},
+    // Deferiprona
+    {farmaco:"Deferiprona", comerciais:["Ferriprox BD"], nutriente:"Álcool", categoria:"outro",
+     efeito:"O consumo de álcool pode resultar em liberação mais rápida da deferiprona (comprimido de liberação modificada), podendo levar à superdose.", mecanismo:"Em estudo de dissolução in vitro, álcool a 40% (v/v) levou à liberação de 88% da deferiprona em 2 horas, contra 4% sem álcool.",
+     manejo:"evitar", recomendacao:"Evitar o consumo de álcool durante o tratamento com Ferriprox BD.",
+     fonte:"Bula profissional — Ferriprox BD (Chiesi)"},
+    {farmaco:"Deferiprona", comerciais:["Ferriprox BD"], nutriente:"Alumínio (antiácidos)", categoria:"mineral",
+     efeito:"A deferiprona se liga a cátions metálicos, com possibilidade de interação com antiácidos à base de alumínio.", mecanismo:"Ligação da deferiprona a cátions metálicos.",
+     manejo:"separar", recomendacao:"Não ingerir simultaneamente antiácidos à base de alumínio e deferiprona (a bula não especifica intervalo).",
+     fonte:"Bula profissional — Ferriprox BD (Chiesi)"},
+    {farmaco:"Deferiprona", comerciais:["Ferriprox BD"], nutriente:"Ferro e zinco (cátions polivalentes)", categoria:"mineral",
+     efeito:"A deferiprona tem o potencial de se ligar a cátions polivalentes, como ferro e zinco (informação de estudos in vitro).", mecanismo:"Ligação da deferiprona a cátions polivalentes.",
+     manejo:"atencao", recomendacao:"Considerar o potencial de ligação a ferro e zinco; a bula não especifica intervalo de administração para esses minerais.",
+     fonte:"Bula profissional — Ferriprox BD (Chiesi)"},
+    {farmaco:"Deferiprona", comerciais:["Ferriprox BD"], nutriente:"Vitamina C", categoria:"vitamina",
+     efeito:"A segurança do uso concomitante não foi formalmente estudada; há relato de interação adversa entre a deferoxamina (outro quelante) e a vitamina C.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Ter cuidado na administração simultânea de deferiprona e vitamina C.",
+     fonte:"Bula profissional — Ferriprox BD (Chiesi)"},
+    {farmaco:"Deferiprona", comerciais:["Ferriprox"], nutriente:"Alimentos (refeições)", categoria:"alimento",
+     efeito:"No comprimido de 500 mg, o pico sérico pode se estender de 45-60 minutos (jejum) para 2 horas e a concentração sérica foi menor no estado alimentado (85 vs. 126 mcmol/L), sem redução da quantidade absorvida.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Não é necessário tomar com alimentação; a bula recomenda tomar às refeições para não esquecer doses.",
+     fonte:"Bula profissional — Ferriprox (Chiesi)"},
+    // Dicloridrato de sapropterina
+    {farmaco:"Dicloridrato de sapropterina", comerciais:["Kuvan"], nutriente:"Alimentos (refeição hiperlipídica e hipercalórica)", categoria:"alimento",
+     efeito:"A absorção é maior após refeição hiperlipídica e hipercalórica do que em jejum, com concentrações séricas máximas em média 40-85% mais elevadas, atingidas 4 a 5 horas após a administração.", mecanismo:"Não detalhado na bula.",
+     manejo:"atencao", recomendacao:"Administrar juntamente com uma refeição para aumentar a absorção.",
+     fonte:"Bula profissional — Kuvan (BioMarin)"},
+    {farmaco:"Dicloridrato de sapropterina", comerciais:["Kuvan"], nutriente:"Fenilalanina e proteínas da dieta", categoria:"alimento",
+     efeito:"Durante o tratamento é necessário monitorar ativamente a fenilalanina e as proteínas ingeridas; o medicamento pode causar baixos níveis séricos de fenilalanina.", mecanismo:"Não detalhado na bula.",
+     manejo:"monitorar", recomendacao:"Manter dieta restrita em fenilalanina, monitorando a ingestão de fenilalanina e de proteína total para controlar os níveis sanguíneos e o equilíbrio nutricional.",
+     fonte:"Bula profissional — Kuvan (BioMarin)"},
   ];
 
   var MANAGE_META = {
@@ -2512,7 +2548,7 @@
       '<span class="stat"><b>'+drugs+'</b> fármacos mapeados</span>' +
       '<span class="stat"><b>'+DATA.length+'</b> interações registradas</span>' +
       '<span class="stat">fonte: <b>ANVISA</b> (bulas profissionais)</span>' +
-      '<span class="stat">atualizado em <b>24/12/2026</b></span>';
+      '<span class="stat">atualizado em <b>26/12/2026</b></span>';
   }
 
   function renderAboutList(){
@@ -2656,7 +2692,7 @@
   document.getElementById("exportBtn").addEventListener("click", exportCSV);
 
   document.getElementById("pagefoot").innerHTML =
-    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 24/12/2026, sem revisão farmacêutica/nutricional formal." +
+    "Protótipo de pesquisa — dados extraídos de bulas ANVISA em 26/12/2026, sem revisão farmacêutica/nutricional formal." +
     '<div class="credit">Feito por Venicius Gomes · ' +
     '<a href="https://www.linkedin.com/in/venicius-gomes-santiago" target="_blank" rel="noopener">LinkedIn</a> · ' +
     '<a href="https://github.com/veniciusgomes" target="_blank" rel="noopener">GitHub</a></div>';
